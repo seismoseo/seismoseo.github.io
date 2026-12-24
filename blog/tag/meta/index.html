@@ -85,7 +85,12 @@ ninja.data = [{
       },{id: "news-launched-my-personal-website-more-to-come-publications-notes-and-project-updates",
           title: 'Launched my personal website. 🌏 More to come — publications, notes, and project...',
           description: "",
-          section: "News",},{id: "projects-korea-cluster-relocation",
+          section: "News",},{id: "projects-korean-earthquakes-located-independently",
+          title: 'Korean earthquakes, located independently',
+          description: "Every earthquake in KMA&#39;s list re-picked and re-located from the raw waveforms with PocketQuake — stations, picks, residuals and 95 % uncertainties on a live map, updated hourly.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/0_korea_quakes/";
+            },},{id: "projects-korea-cluster-relocation",
           title: 'Korea cluster relocation',
           description: "Reproducible pipeline for relative (double-difference) relocation of earthquake clusters in Korea — HYPOINVERSE + HypoDD with waveform cross-correlation.",
           section: "Projects",handler: () => {
